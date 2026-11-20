@@ -42,16 +42,10 @@
 [Bb]uild/
 [Bb]uild-*/
 cmake-build-*/
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
 [Dd]ebug/
 [Rr]elease/
 x64/
 x84/
->>>>>>> 7d40312 (Initial commit)
->>>>>>> 2052e8f (Initial commit)
 
 # CMake generated files
 CMakeFiles/
@@ -60,13 +54,7 @@ cmake_install.cmake
 Makefile
 install_manifest.txt
 compile_commands.json
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
 CMakeSettings.json
->>>>>>> 7d40312 (Initial commit)
->>>>>>> 2052e8f (Initial commit)
 
 # Temporary files
 *.tmp
@@ -83,10 +71,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
 
 # Visual Studio
 .vs/
@@ -96,5 +80,3 @@ Testing/
 *.sln.docstates
 *.rsuser
 *.vcxproj.user
->>>>>>> 7d40312 (Initial commit)
->>>>>>> 2052e8f (Initial commit)
