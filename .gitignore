@@ -1,0 +1,100 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+*.so.*
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build directories
+[Bb]uild/
+[Bb]uild-*/
+cmake-build-*/
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+[Dd]ebug/
+[Rr]elease/
+x64/
+x84/
+>>>>>>> 7d40312 (Initial commit)
+>>>>>>> 2052e8f (Initial commit)
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+CMakeSettings.json
+>>>>>>> 7d40312 (Initial commit)
+>>>>>>> 2052e8f (Initial commit)
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# vcpkg
+vcpkg_installed/
+
+# debug information files
+*.dwo
+
+# test output & cache
+Testing/
+.cache/
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.vcxproj.user
+>>>>>>> 7d40312 (Initial commit)
+>>>>>>> 2052e8f (Initial commit)
