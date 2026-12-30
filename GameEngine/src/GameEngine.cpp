@@ -8,7 +8,7 @@ int main()
     glfwInit();
 
     {
-        EngineCore core;
+        GameEngine::Core::EngineCore core;
 
         try
         {
